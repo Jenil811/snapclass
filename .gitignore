@@ -1,0 +1,29 @@
+# Secrets
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Model / data files
+*.dat
+*.pkl
+*.pth
+*.onnx
+*.h5
+*.npy
+*.npz
+models/
+data/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+
+# Code review graph (local index, not source)
+.code-review-graph/

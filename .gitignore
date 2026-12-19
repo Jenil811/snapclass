@@ -27,3 +27,21 @@ Thumbs.db
 
 # Code review graph (local index, not source)
 .code-review-graph/
+
+20180402-114759/
+*.ckpt*
+*.pb
+*.pkl
+*.h5
+*.tflite
+dataset/
+faces/
+output/
+images/
+*.jpg
+*.jpeg
+*.png
+venv/
+env/
+__pycache__/
+.env
